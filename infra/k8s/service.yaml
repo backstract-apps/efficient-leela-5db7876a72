@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-leela-5db7876a72-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: efficient-leela-5db7876a72
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
